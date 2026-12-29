@@ -1,0 +1,5 @@
+# Konfigurasi lokal dan rahasia aplikasi
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
